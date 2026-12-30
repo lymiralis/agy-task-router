@@ -1,0 +1,6 @@
+{
+  "name": "agy-task-router",
+  "displayName": "AGY Task Router",
+  "version": "0.1.0",
+  "description": "Single-entry /route skill that grounds repo or session context, selects the optimal Antigravity execution mode, executes in-place when possible, or outputs a chip-safe ready-to-paste prompt body for /boost, /swarm, /goal, or /teamwork."
+}
