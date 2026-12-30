@@ -82,6 +82,13 @@ See [docs/slash-commands-guide.md](./docs/slash-commands-guide.md) for the full 
 
 ---
 
+## Contributors / 贡献者
+
+- **[lymiralis](https://github.com/lymiralis)** — Creator, real-world workflow design & verification
+- **[Google Antigravity](https://antigravity.google)** (Gemini 4 Neon) — Co-author, plugin architecture, docs & implementation
+
+---
+
 ## License / 协议
 
 Licensed under the **MIT + No Capture License (MITNC-1.1)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`). See [LICENSE](./LICENSE) for full terms.
