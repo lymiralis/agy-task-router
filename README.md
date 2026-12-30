@@ -91,4 +91,4 @@ See [docs/slash-commands-guide.md](./docs/slash-commands-guide.md) for the full 
 
 ## License / 协议
 
-Licensed under the **MIT + No Capture License (MITNC-1.1)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`). See [LICENSE](./LICENSE) for full terms.
+Licensed under the **[MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`). See [LICENSE](./LICENSE) for full terms.
